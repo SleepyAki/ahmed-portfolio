@@ -72,6 +72,15 @@ export const PROJECTS = [
     linkLabel: "Visit Website ↗",
     icon: "🎬",
   },
+  {
+    title: "Upward",
+    description:
+      "Responsive e-commerce services and training platform covering marketplace growth, specialist programs, careers, and client enquiries.",
+    tags: ["Web Design", "E-commerce", "Responsive"],
+    link: "https://upwardpk.com/",
+    linkLabel: "Visit Website ↗",
+    icon: "🚀",
+  },
 ];
 
 export const CONTACT = [
