@@ -3,6 +3,14 @@
 
 export const EXPERIENCE = [
   {
+    title: "Product Owner",
+    company: "Sunset Hills Imaging · St. Louis, MO, USA",
+    date: "Feb 2026 - Sep 2026",
+    description:
+      "Led the redesign of the clinic's former WordPress website, resolved site issues, and managed SEO improvements.",
+    icon: "💼",
+  },
+  {
     title: "Freelance GMB Specialist",
     company: "Fiverr",
     date: "Sept 2023 - Present",
@@ -80,6 +88,15 @@ export const PROJECTS = [
     link: "https://upwardpk.com/",
     linkLabel: "Visit Website ↗",
     icon: "🚀",
+  },
+  {
+    title: "Sunset Hills Imaging",
+    description:
+      "As Product Owner from February to September 2026, I redesigned the clinic's former WordPress site and fixed site issues. During the SEO work, monthly search impressions grew from 15,000 to 50,000 in three months.",
+    tags: ["WordPress", "Redesign", "SEO"],
+    link: "https://sunsethillsimaging.com/",
+    linkLabel: "Visit Current Website ↗",
+    icon: "🏥",
   },
 ];
 
