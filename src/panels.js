@@ -98,6 +98,16 @@ export const PROJECTS = [
     linkLabel: "Visit Current Website ↗",
     icon: "🏥",
   },
+  {
+    title: "Lakeer",
+    description:
+      "A drawing game I built where friends take turns adding one line to a shared sketch. Play for 5, 10 or 15 rounds, or keep going in Endless mode and replay the result.",
+    tags: ["React", "TypeScript", "Vercel Blob"],
+    link: "https://lakeer-delta.vercel.app/",
+    linkLabel: "Play Lakeer ↗",
+    source: "https://github.com/SleepyAki/lakeer",
+    icon: "✏️",
+  },
 ];
 
 export const CONTACT = [

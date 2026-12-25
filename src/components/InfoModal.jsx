@@ -100,6 +100,11 @@ const InfoModal = ({ panelId, onClose }) => {
                   <a href={proj.link} target="_blank" rel="noreferrer" className="project-link">
                     {proj.linkLabel}
                   </a>
+                  {proj.source && (
+                    <a href={proj.source} target="_blank" rel="noreferrer" className="project-link">
+                      GitHub ↗
+                    </a>
+                  )}
                 </div>
               ))}
             </div>

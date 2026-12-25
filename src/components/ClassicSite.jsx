@@ -4,7 +4,7 @@ const InfoModal = lazy(() => import('./InfoModal'));
 import './Portfolio.css';
 
 const labels = { frontend: 'Frontend', backend: 'Backend', graphics_3d: '3D & graphics', ai_tools: 'AI & tools' };
-const projectTypes = ['AI DEVELOPMENT', 'LOCAL SEARCH', 'WEB APPLICATION', 'WIX DEVELOPMENT', 'E-COMMERCE PLATFORM', 'WORDPRESS & SEO'];
+const projectTypes = ['AI DEVELOPMENT', 'LOCAL SEARCH', 'WEB APPLICATION', 'WIX DEVELOPMENT', 'E-COMMERCE PLATFORM', 'WORDPRESS & SEO', 'MULTIPLAYER DRAWING GAME'];
 
 export default function ClassicSite({ onEnterRoom }) {
   const [panel, setPanel] = useState(null);
@@ -40,11 +40,15 @@ export default function ClassicSite({ onEnterRoom }) {
         </section>
         <section className="portfolio-section wrap" id="projects" aria-labelledby="work-title">
           <div className="section-heading"><div><p className="eyebrow">01 / SELECTED WORK</p><h2 id="work-title">Ideas put to work<span className="accent">.</span></h2></div><a className="text-link" href="https://github.com/SleepyAki" target="_blank" rel="noreferrer">More on GitHub ↗</a></div>
-          <div className="project-grid">{PROJECTS.map((project, index) => <a className={`work-card work-card-${index}`} href={project.link} target="_blank" rel="noreferrer" key={project.title}>
+          <div className="project-grid">{PROJECTS.map((project, index) => <article className={`work-card work-card-${index}`} key={project.title}>
             <div className="work-card-top"><span className="work-number">0{index + 1}</span><span className="work-arrow" aria-hidden="true">↗</span></div>
             <p className="work-type">{projectTypes[index]}</p><h3>{project.title}</h3><p className="work-description">{project.description}</p>
-            <div className="work-tags">{project.tags.map(tag => <span key={tag}>{tag}</span>)}</div><div className="work-destination">{project.linkLabel}<span className="sr-only"> (opens in a new tab)</span></div>
-          </a>)}</div>
+            <div className="work-tags">{project.tags.map(tag => <span key={tag}>{tag}</span>)}</div>
+            <div className="work-destination">
+              <a className="work-primary" href={project.link} target="_blank" rel="noreferrer" aria-label={`${project.title} - ${project.linkLabel} (opens in a new tab)`}>{project.linkLabel}</a>
+              {project.source && <a className="work-source" href={project.source} target="_blank" rel="noreferrer" aria-label={`${project.title} on GitHub (opens in a new tab)`}>GitHub ↗</a>}
+            </div>
+          </article>)}</div>
         </section>
         <section className="portfolio-section wrap about-section" id="about" aria-labelledby="about-title">
           <div><p className="eyebrow">02 / A LITTLE ABOUT ME</p><h2 id="about-title">Always learning.<br />Always building.</h2><button className="text-link" onClick={() => setPanel('about')}>More about me ↗</button></div>
