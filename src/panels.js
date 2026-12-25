@@ -101,7 +101,7 @@ export const PROJECTS = [
   {
     title: "Lakeer",
     description:
-      "A drawing game I built where friends take turns adding one line to a shared sketch. Play for 5, 10 or 15 rounds, or keep going in Endless mode and replay the result.",
+      "My team and I built Lakeer for Banao.pk’s 72-hour Banao Express competition. Friends take turns adding one line to a shared drawing. Lakeer won Best App in the “Forwarded many times” category and placed 7th out of 171 overall.",
     tags: ["React", "TypeScript", "Vercel Blob"],
     link: "https://lakeer-delta.vercel.app/",
     linkLabel: "Play Lakeer ↗",
